@@ -1,0 +1,7 @@
+{
+  "name": "CulinaryAI - Smart Fridge Assistant",
+  "description": "A sleek, AI-powered kitchen companion that identifies ingredients from your fridge photos and suggests healthy recipes with step-by-step voice guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
